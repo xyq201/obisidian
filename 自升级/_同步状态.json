@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-01",
+  "last_run": null,
+  "ima": {
+    "knowledge_base_id": "ima_kb_BoQkXLT2",
+    "knowledge_base_name": "化妆品知识库",
+    "baseline_captured_at": "2026-12-01",
+    "baseline_item_total": 381,
+    "root_folders": [
+      { "folder_id": "folder_7506910953604294", "name": "保湿屏障", "file_number": 24, "last_update_wording": "11/16更新" },
+      { "folder_id": "folder_7515659365777861", "name": "原料商目录", "file_number": 7, "last_update_wording": "11/13更新" },
+      { "folder_id": "folder_7511318001094758", "name": "原料代码库", "file_number": 52, "last_update_wording": "10/29更新" },
+      { "folder_id": "folder_7506910966214799", "name": "基础基质表活", "file_number": 14, "last_update_wording": "10/29更新" },
+      { "folder_id": "folder_7506910936831430", "name": "抗衰紧致", "file_number": 37, "last_update_wording": "10/29更新" },
+      { "folder_id": "folder_7506910957802275", "name": "抗氧化光保护", "file_number": 26, "last_update_wording": "10/20更新" },
+      { "folder_id": "folder_7506910970385972", "name": "其他", "file_number": 5, "last_update_wording": "9/29更新" },
+      { "folder_id": "folder_7506910949416076", "name": "舒缓抗敏", "file_number": 18, "last_update_wording": "9/29更新" },
+      { "folder_id": "folder_7506910941023930", "name": "美白淡斑", "file_number": 10, "last_update_wording": "9/29更新" },
+      { "folder_id": "folder_7506910945221946", "name": "控油祛痘", "file_number": 27, "last_update_wording": "9/28更新" }
+    ],
+    "seen_media_ids": [],
+    "cursor": ""
+  },
+  "tencent_docs": {
+    "tracker_path": "灵感库/腾讯文档学习心得/_已总结追踪.md",
+    "baseline_captured_at": "2026-12-01",
+    "baseline_unique_file_ids": 25,
+    "skip_ext": ["smartcanvas"]
+  },
+  "limits": {
+    "max_ima_items_per_run": 20,
+    "max_tencent_docs_per_run": 10
+  },
+  "rules": {
+    "topics_auto_write": false,
+    "delete_cloud_docs": false,
+    "push_sensitive_content": false,
+    "fail_stop_on_auth_error": true
+  }
+}
