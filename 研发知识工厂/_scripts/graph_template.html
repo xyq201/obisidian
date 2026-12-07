@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>研发知识工厂 · 可视化知识库</title>
+<style>
+  :root{
+    --bg:#f6f9fb; --card:#ffffff; --border:#e2e8f0; --text:#0f172a;
+    --muted:#64748b; --primary:#0ea5e9; --primary-d:#0284c7; --teal:#14b8a6;
+    --shadow:0 2px 10px rgba(15,23,42,.06);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--text);font-size:14px;line-height:1.5}
+  header{padding:14px 18px 10px;background:linear-gradient(135deg,#0ea5e9,#14b8a6);color:#fff}
+  header h1{margin:0;font-size:18px;font-weight:700;letter-spacing:.5px}
+  header .sub{font-size:11.5px;opacity:.9;margin-top:3px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 18px 4px}
+  .stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 8px;text-align:center;box-shadow:var(--shadow)}
+  .stat .num{font-size:20px;font-weight:800;color:var(--primary-d)}
+  .stat .lbl{font-size:11px;color:var(--muted);margin-top:2px}
+  .layout{display:grid;grid-template-columns:1fr 300px;gap:12px;padding:12px 18px 20px;
+    height:calc(100vh - 150px);min-height:480px}
+  .graph-wrap{position:relative;background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+  canvas{display:block;width:100%;height:100%;touch-action:none}
+  .graph-hint{position:absolute;left:10px;bottom:10px;font-size:10.5px;color:var(--muted);
+    background:rgba(255,255,255,.85);padding:4px 8px;border-radius:6px;pointer-events:none}
+  .panel{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:0}
+  .search{width:100%;padding:9px 11px;border:1px solid var(--border);border-radius:8px;font-size:13px;outline:none}
+  .search:focus{border-color:var(--primary)}
+  .filter{display:flex;flex-wrap:nowrap;gap:5px;margin:10px 0;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  .chip{font-size:10.5px;padding:3px 8px;border-radius:12px;border:1px solid var(--border);
+    cursor:pointer;background:#fff;color:var(--muted);user-select:none;white-space:nowrap;flex:none}
+  .chip.on{color:#fff;border-color:transparent}
+  .list{overflow-y:auto;flex:1;margin-top:4px}
+  .item{padding:7px 8px;border-radius:7px;cursor:pointer;border:1px solid transparent;margin-bottom:2px}
+  .item:hover{background:#f1f5f9}
+  .item .t{font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:6px}
+  .item .dot{width:8px;height:8px;border-radius:50%;flex:none}
+  .item .m{font-size:10.5px;color:var(--muted);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .foot{padding:8px 18px 20px;font-size:11px;color:var(--muted);text-align:center}
+  .foot b{color:var(--primary-d)}
+  /* 弹窗 */
+  .modal{position:fixed;inset:0;background:rgba(15,23,42,.45);display:none;align-items:center;justify-content:center;padding:18px;z-index:20}
+  .modal.show{display:flex}
+  .modal .box{background:#fff;border-radius:14px;max-width:520px;width:100%;max-height:80vh;overflow-y:auto;padding:20px}
+  .modal h2{margin:0 0 6px;font-size:17px}
+  .badge{display:inline-block;font-size:10.5px;padding:2px 8px;border-radius:10px;color:#fff;margin:2px 4px 2px 0}
+  .meta-line{font-size:11px;color:var(--muted);margin:8px 0}
+  .summary{background:#f8fafc;border-left:3px solid var(--primary);padding:9px 11px;border-radius:5px;font-size:12.5px;margin:10px 0}
+  .neighbors{margin-top:12px}
+  .neighbors h3{font-size:12px;color:var(--muted);margin:0 0 6px}
+  .nbr{display:inline-block;font-size:11px;padding:4px 9px;background:#f1f5f9;border-radius:6px;margin:0 5px 5px 0;cursor:pointer}
+  .nbr:hover{background:#e0f2fe}
+  .copy-btn{margin-top:14px;width:100%;padding:10px;border:none;border-radius:8px;background:linear-gradient(135deg,#0ea5e9,#14b8a6);color:#fff;font-size:13px;font-weight:600;cursor:pointer}
+  .close{float:right;cursor:pointer;color:var(--muted);font-size:20px;line-height:1}
+  @media(max-width:720px){
+    .stats{grid-template-columns:repeat(4,1fr);gap:5px;padding:10px 10px 2px}
+    .stat .num{font-size:17px}.stat .lbl{font-size:9.5px}
+    .layout{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto;min-height:0;padding:10px}
+    .panel{max-height:42vh}
+    header{padding:12px 14px 8px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>研发知识工厂 · 可视化知识库</h1>
+  <div class="sub" id="gen-time">力导向图谱 · 双链网络 · 手机可离线打开</div>
+</header>
+<div class="stats" id="stats"></div>
+<div class="layout">
+  <div class="graph-wrap">
+    <canvas id="cv"></canvas>
+    <div class="graph-hint">拖动画布平移 · 拖动节点移动 · 点击节点看详情 · 双指/按钮缩放</div>
+  </div>
+  <div class="panel">
+    <input class="search" id="search" placeholder="搜索笔记标题 / 标签 / 摘要…">
+    <div class="filter" id="filter"></div>
+    <div class="list" id="list"></div>
+  </div>
+</div>
+<div class="foot">灵感随时记：在 <b>WorkBuddy 手机 App</b> 对话里说「记一下」→ 落收件箱 → 周五统一加工 → 刷新即见新节点</div>
+
+<div class="modal" id="modal">
+  <div class="box">
+    <span class="close" id="close">×</span>
+    <h2 id="m-title"></h2>
+    <div id="m-badges"></div>
+    <div class="meta-line" id="m-meta"></div>
+    <div class="summary" id="m-summary"></div>
+    <div class="neighbors">
+      <h3>双链邻居（点击跳转）</h3>
+      <div id="m-neighbors"></div>
+    </div>
+    <button class="copy-btn" id="copy-btn">复制「在 WorkBuddy 打开全文」提示</button>
+  </div>
+</div>
+
+<script id="graph-data" type="application/json">/*__GRAPH_DATA__*/</script>
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById('graph-data').textContent);
+  var nodes = DATA.nodes.map(function(n){return Object.assign({},n);});
+  var links = DATA.links.map(function(l){return Object.assign({},l);});
+  var byId = {}; nodes.forEach(function(n){byId[n.id]=n;});
+  links.forEach(function(l){l.s=byId[l.source]; l.t=byId[l.target];});
+  links = links.filter(function(l){return l.s && l.t;});
+
+  // 邻接表
+  var adj={}; nodes.forEach(function(n){adj[n.id]=[];});
+  links.forEach(function(l){adj[l.source].push(l.target);adj[l.target].push(l.source);});
+
+  // 统计卡片
+  var m=DATA.meta;
+  document.getElementById('stats').innerHTML =
+    [['笔记',m.note_count],['双链',m.link_count],['标签',m.tag_count],['目录',m.dirs.length]]
+    .map(function(x){return '<div class="stat"><div class="num">'+x[1]+'</div><div class="lbl">'+x[0]+'</div></div>';}).join('');
+  document.getElementById('gen-time').textContent='生成于 '+m.generated+' · 力导向图谱 / 双链网络 / 手机离线可用';
+
+  // Canvas 力导向
+  var cv=document.getElementById('cv'), ctx=cv.getContext('2d');
+  var W=0,H=0,DPR=window.devicePixelRatio||1;
+  var scale=1, ox=0, oy=0, alpha=1;
+  function resize(){
+    var r=cv.parentElement.getBoundingClientRect();
+    W=r.width;H=r.height;
+    cv.width=W*DPR;cv.height=H*DPR;
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    initPositions();
+  }
+  function initPositions(){
+    nodes.forEach(function(n,i){
+      if(n.x==null){
+        var a=(i/nodes.length)*Math.PI*2;
+        n.x=W/2+Math.cos(a)*Math.min(W,H)*0.3+(Math.random()-.5)*30;
+        n.y=H/2+Math.sin(a)*Math.min(W,H)*0.3+(Math.random()-.5)*30;
+        n.vx=0;n.vy=0;
+      }
+    });
+  }
+  var k=60;
+  function step(){
+    if(alpha<0.005) return;
+    // 斥力
+    for(var i=0;i<nodes.length;i++)for(var j=i+1;j<nodes.length;j++){
+      var a=nodes[i],b=nodes[j],dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy;
+      if(d<1){d=1;dx=(Math.random()-.5);dy=(Math.random()-.5);}
+      var dist=Math.sqrt(d),f=(k*k)/d*alpha;
+      var fx=dx/dist*f,fy=dy/dist*f;
+      a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;
+    }
+    // 引力
+    links.forEach(function(l){
+      var a=l.s,b=l.t,dx=b.x-a.x,dy=b.y-a.y,dist=Math.sqrt(dx*dx+dy*dy)||1;
+      var f=(dist*dist)/k*alpha*0.5,fx=dx/dist*f,fy=dy/dist*f;
+      a.vx+=fx;a.vy+=fy;b.vx-=fx;b.vy-=fy;
+    });
+    // 向心
+    nodes.forEach(function(n){n.vx+=(W/2-n.x)*0.02*alpha;n.vy+=(H/2-n.y)*0.02*alpha;});
+    // 更新
+    nodes.forEach(function(n){
+      if(n.fixed){n.vx=0;n.vy=0;return;}
+      var sp=Math.sqrt(n.vx*n.vx+n.vy*n.vy)||1;
+      n.x+=(n.vx/sp)*Math.min(sp,12);n.y+=(n.vy/sp)*Math.min(sp,12);
+      n.vx*=0.6;n.vy*=0.6;
+      n.x=Math.max(24,Math.min(W-24,n.x));n.y=Math.max(24,Math.min(H-24,n.y));
+    });
+    alpha*=0.985;
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    ctx.save();ctx.translate(ox,oy);ctx.scale(scale,scale);
+    // 边
+    ctx.lineWidth=1;
+    links.forEach(function(l){
+      ctx.strokeStyle='rgba(100,116,139,0.28)';
+      ctx.beginPath();ctx.moveTo(l.s.x,l.s.y);ctx.lineTo(l.t.x,l.t.y);ctx.stroke();
+    });
+    // 节点
+    nodes.forEach(function(n){
+      var r=6+Math.min(n.degree,8)*1.1;
+      ctx.beginPath();ctx.arc(n.x,n.y,r,0,Math.PI*2);
+      ctx.fillStyle=n.color;ctx.globalAlpha=n.dim?0.18:0.92;ctx.fill();
+      ctx.globalAlpha=1;
+      ctx.lineWidth=n===selected?3:1.5;
+      ctx.strokeStyle=n===selected?'#0f172a':'#fff';ctx.stroke();
+      var labelThresh = W<600 ? 6 : 3;  // 手机端只显示高连接节点的标签，降噪
+      if(!n.dim && (n.degree>=labelThresh || n===selected)){
+        ctx.fillStyle='#334155';ctx.font=(n.degree>4?'bold ':'')+'10px sans-serif';
+        ctx.textAlign='center';ctx.fillText(n.label,n.x,n.y+r+11);
+      }
+    });
+    ctx.restore();
+  }
+  function loop(){step();draw();requestAnimationFrame(loop);}
+
+  // 交互：拖拽平移/节点、点击选中、缩放
+  var dragging=null,moved=false,startX=0,startY=0,selected=null;
+  function pos(e){var r=cv.getBoundingClientRect();var x=e.clientX-r.left,y=e.clientY-r.top;
+    return {x:(x-ox)/scale,y:(y-oy)/scale};}
+  function pick(p){var best=null,bd=1e9;nodes.forEach(function(n){
+    var d=Math.hypot(n.x-p.x,n.y-p.y),r=8+Math.min(n.degree,8)*1.1;
+    if(d<r+6&&d<bd){bd=d;best=n;}});return best;}
+  cv.addEventListener('pointerdown',function(e){
+    var p=pos(e),n=pick(p);
+    if(n){dragging={node:n};n.fixed=true;}else{dragging={pan:true};}
+    moved=false;startX=e.clientX;startY=e.clientY;cv.setPointerCapture(e.pointerId);
+  });
+  cv.addEventListener('pointermove',function(e){
+    if(!dragging)return;
+    if(Math.abs(e.clientX-startX)+Math.abs(e.clientY-startY)>4)moved=true;
+    if(dragging.node){var p=pos(e);dragging.node.x=p.x;dragging.node.y=p.y;alpha=Math.max(alpha,0.25);}
+    else{ox+=e.clientX-startX;oy+=e.clientY-startY;startX=e.clientX;startY=e.clientY;}
+  });
+  cv.addEventListener('pointerup',function(e){
+    if(dragging&&dragging.node){dragging.node.fixed=false;if(!moved)openModal(dragging.node);}
+    dragging=null;
+  });
+  cv.addEventListener('wheel',function(e){
+    e.preventDefault();var r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+    var old=scale;scale=Math.max(0.4,Math.min(2.2,scale*(e.deltaY<0?1.1:0.9)));
+    ox=mx-(mx-ox)*(scale/old);oy=my-(my-oy)*(scale/old);
+  },{passive:false});
+  // 双指缩放
+  var pinch=null;
+  cv.addEventListener('touchstart',function(e){
+    if(e.touches.length===2){pinch={d:Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),s:scale};}
+  },{passive:true});
+  cv.addEventListener('touchmove',function(e){
+    if(e.touches.length===2&&pinch){
+      e.preventDefault();var d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
+      scale=Math.max(0.4,Math.min(2.2,pinch.s*d/pinch.d));
+    }
+  },{passive:false});
+
+  // 侧栏：目录筛选 + 列表
+  var activeDirs={};
+  var fbox=document.getElementById('filter');
+  var dirColor={};m.dirs.forEach(function(d){dirColor[d.name]=d.color;});
+  m.dirs.forEach(function(d){
+    var c=document.createElement('span');c.className='chip on';c.textContent=d.name+'('+d.count+')';
+    c.style.background=d.color;activeDirs[d.name]=true;
+    c.onclick=function(){activeDirs[d.name]=!activeDirs[d.name];c.className=activeDirs[d.name]?'chip on':'chip';
+      c.style.background=activeDirs[d.name]?d.color:'#fff';c.style.color=activeDirs[d.name]?'#fff':'#64748b';
+      nodes.forEach(function(n){n.dim=!activeDirs[n.dir];});renderList();};
+    fbox.appendChild(c);
+  });
+  var searchEl=document.getElementById('search');
+  searchEl.oninput=renderList;
+  function renderList(){
+    var q=searchEl.value.trim().toLowerCase();
+    var arr=nodes.filter(function(n){
+      if(!activeDirs[n.dir])return false;
+      if(!q)return true;
+      return (n.label+' '+n.tags.join(' ')+' '+n.summary).toLowerCase().indexOf(q)>=0;
+    }).sort(function(a,b){return b.degree-a.degree;});
+    document.getElementById('list').innerHTML=arr.slice(0,80).map(function(n){
+      return '<div class="item" data-id="'+n.id+'"><div class="t"><span class="dot" style="background:'+n.color+'"></span>'+n.label+'</div>'+
+        '<div class="m">'+n.dir+' · '+n.degree+' 链接'+(n.summary?' · '+n.summary:'')+'</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('.item'),function(el){
+      el.onclick=function(){var n=byId[el.getAttribute('data-id')];if(n)openModal(n);};
+    });
+  }
+
+  // 弹窗
+  var modal=document.getElementById('modal');
+  function openModal(n){
+    selected=n;
+    document.getElementById('m-title').textContent=n.label;
+    document.getElementById('m-badges').innerHTML=
+      '<span class="badge" style="background:'+n.color+'">'+n.dir+'</span>'+
+      n.tags.slice(0,6).map(function(t){return '<span class="badge" style="background:#94a3b8">'+t+'</span>';}).join('');
+    document.getElementById('m-meta').textContent='更新：'+(n.updated||'—')+' · 双链数：'+n.degree+' · 文件：'+n.id;
+    document.getElementById('m-summary').textContent=n.summary||'（暂无摘要）';
+    document.getElementById('m-neighbors').innerHTML=adj[n.id].length?
+      adj[n.id].map(function(id){var t=byId[id];return t?'<span class="nbr" data-id="'+id+'">'+t.label+'</span>':'';}).join(''):
+      '<span style="font-size:11px;color:#94a3b8">暂无双链邻居</span>';
+    Array.prototype.forEach.call(document.querySelectorAll('.nbr'),function(el){
+      el.onclick=function(){var t=byId[el.getAttribute('data-id')];if(t){modal.classList.remove('show');openModal(t);}};
+    });
+    modal.classList.add('show');
+  }
+  document.getElementById('close').onclick=function(){modal.classList.remove('show');selected=null;};
+  modal.onclick=function(e){if(e.target===modal){modal.classList.remove('show');selected=null;}};
+  document.getElementById('copy-btn').onclick=function(){
+    var n=selected;if(!n)return;
+    var txt='在 WorkBuddy 打开知识库全文：研发知识工厂/'+n.id;
+    if(navigator.clipboard)navigator.clipboard.writeText(txt);
+    this.textContent='已复制 ✓';var self=this;setTimeout(function(){self.textContent='复制「在 WorkBuddy 打开全文」提示';},1500);
+  };
+
+  resize();renderList();loop();
+  window.addEventListener('resize',function(){resize();});
+})();
+</script>
+</body>
+</html>

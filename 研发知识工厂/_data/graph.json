@@ -1,0 +1,950 @@
+{
+  "meta": {
+    "generated": "2026-12-08 07:50:17",
+    "note_count": 34,
+    "link_count": 101,
+    "tag_count": 47,
+    "dirs": [
+      {
+        "name": "(root)",
+        "count": 5,
+        "color": "#64748b"
+      },
+      {
+        "name": "00_收件箱",
+        "count": 4,
+        "color": "#0ea5e9"
+      },
+      {
+        "name": "01_原料库",
+        "count": 2,
+        "color": "#14b8a6"
+      },
+      {
+        "name": "02_配方库",
+        "count": 2,
+        "color": "#f59e0b"
+      },
+      {
+        "name": "03_法规合规",
+        "count": 6,
+        "color": "#f43f5e"
+      },
+      {
+        "name": "04_功效评价",
+        "count": 2,
+        "color": "#8b5cf6"
+      },
+      {
+        "name": "05_竞品市场",
+        "count": 2,
+        "color": "#ec4899"
+      },
+      {
+        "name": "06_项目输出",
+        "count": 5,
+        "color": "#10b981"
+      },
+      {
+        "name": "07_复盘迭代",
+        "count": 6,
+        "color": "#6366f1"
+      }
+    ],
+    "top_tags": [
+      [
+        "MOC",
+        9
+      ],
+      [
+        "研发知识工厂",
+        6
+      ],
+      [
+        "法规",
+        5
+      ],
+      [
+        "复盘",
+        3
+      ],
+      [
+        "收件箱",
+        2
+      ],
+      [
+        "Inbox",
+        2
+      ],
+      [
+        "化妆品安全技术规范",
+        2
+      ],
+      [
+        "功效评价",
+        2
+      ],
+      [
+        "运行节奏",
+        1
+      ],
+      [
+        "SOP",
+        1
+      ],
+      [
+        "总入口",
+        1
+      ],
+      [
+        "学习路径",
+        1
+      ]
+    ]
+  },
+  "nodes": [
+    {
+      "id": "_运行手册.md",
+      "label": "_运行手册",
+      "dir": "(root)",
+      "color": "#64748b",
+      "tags": [
+        "研发知识工厂",
+        "运行节奏",
+        "SOP"
+      ],
+      "updated": "2026-12-08",
+      "summary": "",
+      "degree": 12
+    },
+    {
+      "id": "README.md",
+      "label": "README",
+      "dir": "(root)",
+      "color": "#64748b",
+      "tags": [
+        "研发知识工厂",
+        "MOC",
+        "总入口"
+      ],
+      "updated": "2026-11-26",
+      "summary": "1. 把一份原料 TDS 或论文丢进 00_收件箱/README|收件箱，对 WorkBuddy 说「按原料档案模板加工这篇」。",
+      "degree": 16
+    },
+    {
+      "id": "_待重试.md",
+      "label": "_待重试",
+      "dir": "(root)",
+      "color": "#64748b",
+      "tags": [],
+      "updated": "2026-11-28",
+      "summary": "1. tdocs-app 连接器状态矛盾：列表 connected，但 reconnect_plugin 返回「未连接」；授权请求被系统判定本轮已失败、拒绝重试",
+      "degree": 0
+    },
+    {
+      "id": "_知识与工具清单.md",
+      "label": "_知识与工具清单",
+      "dir": "(root)",
+      "color": "#64748b",
+      "tags": [
+        "研发知识工厂",
+        "学习路径",
+        "工具"
+      ],
+      "updated": "2026-11-26",
+      "summary": "1. 先搭骨架（你正在做）：把本工厂目录跑起来，形成收集习惯。",
+      "degree": 5
+    },
+    {
+      "id": "_知识图谱.md",
+      "label": "_知识图谱",
+      "dir": "(root)",
+      "color": "#64748b",
+      "tags": [
+        "研发知识工厂",
+        "图谱",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 12
+    },
+    {
+      "id": "05_竞品市场/README.md",
+      "label": "README",
+      "dir": "05_竞品市场",
+      "color": "#ec4899",
+      "tags": [
+        "竞品市场",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 5
+    },
+    {
+      "id": "05_竞品市场/_模板-竞品拆解.md",
+      "label": "_模板-竞品拆解",
+      "dir": "05_竞品市场",
+      "color": "#ec4899",
+      "tags": [
+        "竞品"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 1
+    },
+    {
+      "id": "01_原料库/_模板-原料档案.md",
+      "label": "_模板-原料档案",
+      "dir": "01_原料库",
+      "color": "#14b8a6",
+      "tags": [
+        "原料"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 3
+    },
+    {
+      "id": "01_原料库/README.md",
+      "label": "README",
+      "dir": "01_原料库",
+      "color": "#14b8a6",
+      "tags": [
+        "原料库",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 12
+    },
+    {
+      "id": "00_收件箱/README.md",
+      "label": "README",
+      "dir": "00_收件箱",
+      "color": "#0ea5e9",
+      "tags": [
+        "收件箱",
+        "Inbox"
+      ],
+      "updated": "2026-12-08",
+      "summary": "1. 直接把资料发给 WorkBuddy（链接 / PDF / 图片 / 截图 / 语音速记 / 复制粘贴的正文均可），WorkBuddy 会代你写入本收件箱并",
+      "degree": 8
+    },
+    {
+      "id": "00_收件箱/每日资讯汇总/README.md",
+      "label": "README",
+      "dir": "00_收件箱",
+      "color": "#0ea5e9",
+      "tags": [
+        "收件箱",
+        "每日资讯",
+        "定时汇总",
+        "Inbox"
+      ],
+      "updated": "2026-12-06",
+      "summary": "1. 生成当日汇总前，先读取本目录近 7 天的 资讯汇总_.md，提取已用主题清单（原料名+产品名+公告号）。",
+      "degree": 6
+    },
+    {
+      "id": "00_收件箱/每日资讯汇总/每日化妆品资讯汇总_2026-12-05_第二批.md",
+      "label": "每日化妆品资讯汇总_2026-12-05_第二批",
+      "dir": "00_收件箱",
+      "color": "#0ea5e9",
+      "tags": [],
+      "updated": "2026-12-05",
+      "summary": "<!DOCTYPE html>",
+      "degree": 0
+    },
+    {
+      "id": "00_收件箱/每日资讯汇总/每日化妆品资讯汇总_2026-12-05.md",
+      "label": "每日化妆品资讯汇总_2026-12-05",
+      "dir": "00_收件箱",
+      "color": "#0ea5e9",
+      "tags": [],
+      "updated": "2026-12-05",
+      "summary": "<!DOCTYPE html>",
+      "degree": 0
+    },
+    {
+      "id": "02_配方库/README.md",
+      "label": "README",
+      "dir": "02_配方库",
+      "color": "#f59e0b",
+      "tags": [
+        "配方库",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 13
+    },
+    {
+      "id": "02_配方库/_模板-配方档案.md",
+      "label": "_模板-配方档案",
+      "dir": "02_配方库",
+      "color": "#f59e0b",
+      "tags": [
+        "配方"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 2
+    },
+    {
+      "id": "03_法规合规/法规速记-2026年第99号-规范修订实施.md",
+      "label": "法规速记-2026年第99号-规范修订实施",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规",
+        "化妆品安全技术规范",
+        "禁限用原料",
+        "限值",
+        "过渡实施"
+      ],
+      "updated": "2026-11-28",
+      "summary": "一、关于已注册备案产品注册备案信息变更更新事宜",
+      "degree": 8
+    },
+    {
+      "id": "03_法规合规/README.md",
+      "label": "README",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规合规",
+        "MOC"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 16
+    },
+    {
+      "id": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md",
+      "label": "法规速记-2026年第105号-检验方法纳入规范",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规",
+        "检验方法",
+        "化妆品安全技术规范",
+        "微生物"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 6
+    },
+    {
+      "id": "03_法规合规/_模板-法规速记.md",
+      "label": "_模板-法规速记",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 1
+    },
+    {
+      "id": "03_法规合规/法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录.md",
+      "label": "法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规",
+        "新原料",
+        "已使用原料目录",
+        "动态调整"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 4
+    },
+    {
+      "id": "03_法规合规/法规速记-2026年第70号-注册备案事项.md",
+      "label": "法规速记-2026年第70号-注册备案事项",
+      "dir": "03_法规合规",
+      "color": "#f43f5e",
+      "tags": [
+        "法规",
+        "注册备案",
+        "报送码",
+        "动物试验",
+        "功效评价"
+      ],
+      "updated": "2026-11-28",
+      "summary": "一、关于鼓励化妆品新品在中国首发",
+      "degree": 7
+    },
+    {
+      "id": "04_功效评价/README.md",
+      "label": "README",
+      "dir": "04_功效评价",
+      "color": "#8b5cf6",
+      "tags": [
+        "功效评价",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 12
+    },
+    {
+      "id": "04_功效评价/_模板-功效实验记录.md",
+      "label": "_模板-功效实验记录",
+      "dir": "04_功效评价",
+      "color": "#8b5cf6",
+      "tags": [
+        "功效",
+        "实验"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 1
+    },
+    {
+      "id": "07_复盘迭代/README.md",
+      "label": "README",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "复盘迭代",
+        "MOC"
+      ],
+      "updated": "2026-12-06",
+      "summary": "",
+      "degree": 8
+    },
+    {
+      "id": "07_复盘迭代/_模板-月度盘点.md",
+      "label": "_模板-月度盘点",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "复盘"
+      ],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 2
+    },
+    {
+      "id": "07_复盘迭代/自研知识助手流程_借鉴Wikian范式_2026-12-06.md",
+      "label": "自研知识助手流程_借鉴Wikian范式_2026-12-06",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "知识助手",
+        "Wikian范式",
+        "自研",
+        "本地可控",
+        "研发知识工厂"
+      ],
+      "updated": "2026-12-06",
+      "summary": "1. 断链：双向链接（wiki link）指向不存在的笔记；",
+      "degree": 4
+    },
+    {
+      "id": "07_复盘迭代/Wikian插件风险对照与本地替代方案评估_2026-12-06.md",
+      "label": "Wikian插件风险对照与本地替代方案评估_2026-12-06",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "Obsidian",
+        "Wikian",
+        "数据安全",
+        "研发知识工厂",
+        "工具评估"
+      ],
+      "updated": "2026-12-06",
+      "summary": "用户询问 GitHub 上是否有叫 Wikian 的插件，并要求评估其安全性与替代方案。",
+      "degree": 1
+    },
+    {
+      "id": "07_复盘迭代/周复盘-2026-W48.md",
+      "label": "周复盘-2026-W48",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "复盘",
+        "周复盘"
+      ],
+      "updated": "2026-11-28",
+      "summary": "1. 工厂已搭好但尚未\"喂养\"：本周唯一入库内容是骨架本身（23 文件），00~07 各库无任何原料/配方/实验/竞品实体档案，知识工厂处于\"有流水线、无原料\"",
+      "degree": 11
+    },
+    {
+      "id": "07_复盘迭代/_模板-周复盘.md",
+      "label": "_模板-周复盘",
+      "dir": "07_复盘迭代",
+      "color": "#6366f1",
+      "tags": [
+        "复盘"
+      ],
+      "updated": "2026-12-06",
+      "summary": "",
+      "degree": 5
+    },
+    {
+      "id": "06_项目输出/README.md",
+      "label": "README",
+      "dir": "06_项目输出",
+      "color": "#10b981",
+      "tags": [
+        "项目输出",
+        "MOC"
+      ],
+      "updated": "2026-11-26",
+      "summary": "",
+      "degree": 11
+    },
+    {
+      "id": "06_项目输出/功效论证/README.md",
+      "label": "README",
+      "dir": "06_项目输出",
+      "color": "#10b981",
+      "tags": [],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 3
+    },
+    {
+      "id": "06_项目输出/备案资料/README.md",
+      "label": "README",
+      "dir": "06_项目输出",
+      "color": "#10b981",
+      "tags": [],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 2
+    },
+    {
+      "id": "06_项目输出/配方草案/README.md",
+      "label": "README",
+      "dir": "06_项目输出",
+      "color": "#10b981",
+      "tags": [],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 3
+    },
+    {
+      "id": "06_项目输出/专利交底/README.md",
+      "label": "README",
+      "dir": "06_项目输出",
+      "color": "#10b981",
+      "tags": [],
+      "updated": "2026-11-28",
+      "summary": "",
+      "degree": 2
+    }
+  ],
+  "links": [
+    {
+      "source": "00_收件箱/README.md",
+      "target": "00_收件箱/每日资讯汇总/README.md"
+    },
+    {
+      "source": "00_收件箱/README.md",
+      "target": "_知识图谱.md"
+    },
+    {
+      "source": "00_收件箱/README.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "00_收件箱/每日资讯汇总/README.md",
+      "target": "00_收件箱/README.md"
+    },
+    {
+      "source": "00_收件箱/每日资讯汇总/README.md",
+      "target": "07_复盘迭代/README.md"
+    },
+    {
+      "source": "00_收件箱/每日资讯汇总/README.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "01_原料库/README.md",
+      "target": "00_收件箱/README.md"
+    },
+    {
+      "source": "01_原料库/README.md",
+      "target": "01_原料库/_模板-原料档案.md"
+    },
+    {
+      "source": "01_原料库/_模板-原料档案.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "02_配方库/README.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "02_配方库/README.md",
+      "target": "02_配方库/_模板-配方档案.md"
+    },
+    {
+      "source": "02_配方库/README.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "02_配方库/README.md",
+      "target": "05_竞品市场/README.md"
+    },
+    {
+      "source": "02_配方库/README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "02_配方库/_模板-配方档案.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "03_法规合规/_模板-法规速记.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "03_法规合规/法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "03_法规合规/法规速记-2026年第70号-注册备案事项.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "03_法规合规/法规速记-2026年第99号-规范修订实施.md"
+    },
+    {
+      "source": "03_法规合规/README.md",
+      "target": "07_复盘迭代/周复盘-2026-W48.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md",
+      "target": "03_法规合规/法规速记-2026年第99号-规范修订实施.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第70号-注册备案事项.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第70号-注册备案事项.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第70号-注册备案事项.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第70号-注册备案事项.md",
+      "target": "03_法规合规/法规速记-2026年第99号-规范修订实施.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第99号-规范修订实施.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第99号-规范修订实施.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第99号-规范修订实施.md",
+      "target": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md"
+    },
+    {
+      "source": "03_法规合规/法规速记-2026年第99号-规范修订实施.md",
+      "target": "03_法规合规/法规速记-2026年第70号-注册备案事项.md"
+    },
+    {
+      "source": "04_功效评价/README.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "04_功效评价/README.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "04_功效评价/README.md",
+      "target": "04_功效评价/_模板-功效实验记录.md"
+    },
+    {
+      "source": "05_竞品市场/README.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "05_竞品市场/README.md",
+      "target": "05_竞品市场/_模板-竞品拆解.md"
+    },
+    {
+      "source": "06_项目输出/README.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "06_项目输出/README.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "06_项目输出/README.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "06_项目输出/README.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "06_项目输出/专利交底/README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "06_项目输出/专利交底/README.md",
+      "target": "README.md"
+    },
+    {
+      "source": "06_项目输出/功效论证/README.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "06_项目输出/功效论证/README.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "06_项目输出/功效论证/README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "06_项目输出/备案资料/README.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "06_项目输出/备案资料/README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "06_项目输出/配方草案/README.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "06_项目输出/配方草案/README.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "06_项目输出/配方草案/README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "07_复盘迭代/Wikian插件风险对照与本地替代方案评估_2026-12-06.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "07_复盘迭代/_模板-周复盘.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "07_复盘迭代/_模板-月度盘点.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "07_复盘迭代/周复盘-2026-W48.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "07_复盘迭代/自研知识助手流程_借鉴Wikian范式_2026-12-06.md"
+    },
+    {
+      "source": "07_复盘迭代/README.md",
+      "target": "_知识图谱.md"
+    },
+    {
+      "source": "07_复盘迭代/_模板-周复盘.md",
+      "target": "00_收件箱/每日资讯汇总/README.md"
+    },
+    {
+      "source": "07_复盘迭代/_模板-周复盘.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "03_法规合规/法规速记-2026年11月-羟乙基咪唑烷酮等新原料纳入目录.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "03_法规合规/法规速记-2026年第105号-检验方法纳入规范.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "03_法规合规/法规速记-2026年第70号-注册备案事项.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "03_法规合规/法规速记-2026年第99号-规范修订实施.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "07_复盘迭代/周复盘-2026-W48.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "07_复盘迭代/自研知识助手流程_借鉴Wikian范式_2026-12-06.md",
+      "target": "00_收件箱/README.md"
+    },
+    {
+      "source": "07_复盘迭代/自研知识助手流程_借鉴Wikian范式_2026-12-06.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "07_复盘迭代/自研知识助手流程_借鉴Wikian范式_2026-12-06.md",
+      "target": "_知识图谱.md"
+    },
+    {
+      "source": "README.md",
+      "target": "00_收件箱/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "01_原料库/_模板-原料档案.md"
+    },
+    {
+      "source": "README.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "05_竞品市场/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "06_项目输出/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "07_复盘迭代/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "07_复盘迭代/_模板-周复盘.md"
+    },
+    {
+      "source": "README.md",
+      "target": "_知识与工具清单.md"
+    },
+    {
+      "source": "README.md",
+      "target": "_知识图谱.md"
+    },
+    {
+      "source": "README.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "_知识与工具清单.md",
+      "target": "README.md"
+    },
+    {
+      "source": "_知识与工具清单.md",
+      "target": "_知识图谱.md"
+    },
+    {
+      "source": "_知识与工具清单.md",
+      "target": "_运行手册.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "01_原料库/README.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "02_配方库/README.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "03_法规合规/README.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "04_功效评价/README.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "05_竞品市场/README.md"
+    },
+    {
+      "source": "_知识图谱.md",
+      "target": "README.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "00_收件箱/README.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "00_收件箱/每日资讯汇总/README.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "07_复盘迭代/_模板-周复盘.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "07_复盘迭代/_模板-月度盘点.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "_知识与工具清单.md"
+    },
+    {
+      "source": "_运行手册.md",
+      "target": "_知识图谱.md"
+    }
+  ]
+}
