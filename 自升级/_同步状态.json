@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "created_at": "2026-12-01",
-  "last_run": "2026-12-04",
+  "last_run": "2026-12-11",
   "selection_rule": "仅 create_time 晚于 baseline_captured_at 或 media_id 不在 seen_media_ids 且创建时间不早于基线的条目视为本轮新增/更新；基线存量（2026-12-01 前创建）只保留目录索引，不搬运正文。",
   "ima": {
     "knowledge_base_id": "ima_kb_BoQkXLT2",
@@ -23,27 +23,39 @@
     "seen_media_ids": [],
     "cursor": "",
     "last_scan": {
-      "at": "2026-12-04T16:05:00+08:00",
-      "scope": "根目录 + 17 个文件夹（UPDATE_TS_DESC_SORT_TYPE）",
-      "folders_scanned": 17,
+      "at": "2026-12-11T16:05:00+08:00",
+      "scope": "根目录 + 18 个文件夹（14 个有文件逐夹扫描，4 个空文件夹核对；UPDATE_TS_DESC_SORT_TYPE）",
+      "folders_scanned": 18,
       "latest_create_time_observed_ms": 1794803888045,
       "latest_item_title": "知识点-天然乳木果油保湿功效解析.md (11/16)",
       "new_items": 0,
-      "note": "全库最新条目创建时间 2026-11-16，早于基线 2026-12-01；本轮无新增/更新，未落正文、未做全量搬运。"
+      "note": "全库最新条目创建时间 2026-11-16，早于基线 2026-12-01；根目录最新 11/15。本轮无新增/更新，未落正文、未做全量搬运。"
     }
   },
   "tencent_docs": {
     "tracker_path": "灵感库/腾讯文档学习心得/_已总结追踪.md",
     "baseline_captured_at": "2026-12-01",
     "baseline_unique_file_ids": 25,
-    "skip_ext": ["smartcanvas"]
+    "skip_ext": ["smartcanvas"],
+    "last_scan": {
+      "at": "2026-12-11T16:10:00+08:00",
+      "search_file_unique_ids": 25,
+      "search_file_new": 0,
+      "recent_online_file_new_ids": 10,
+      "archived": 8,
+      "duplicates_registered": 2,
+      "sensitive_metadata_only": 1,
+      "skipped_unclassified": 5,
+      "note": "search_file 单关键词全部已登记；recent_online_file 前 20 条中 8 篇原创笔记落盘，2 个同题副本登记 duplicates；提案类内部项目只记元数据；哈希名文件跳过待确认。"
+    }
   },
   "limits": {
     "max_ima_items_per_run": 20,
     "max_tencent_docs_per_run": 10
   },
   "runs": [
-    { "date": "2026-12-04", "ima_new": 0, "tencent_new": 0, "insights": 0, "status": "ok" }
+    { "date": "2026-12-04", "ima_new": 0, "tencent_new": 0, "insights": 0, "status": "ok" },
+    { "date": "2026-12-11", "ima_new": 0, "tencent_new": 8, "insights": 5, "status": "ok" }
   ],
   "rules": {
     "topics_auto_write": false,
