@@ -24,6 +24,7 @@ import sys
 from datetime import date
 
 # [[目标]] 或 [[目标|显示文本]] 或 [[目标#标题]]
+ATTACH_EXT = {".pdf", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".pptx", ".xlsx", ".docx", ".mp4"}
 WIKILINK_RE = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
 
 EXCLUDE_DIRS = {"_logs", "_scripts", ".git", ".obsidian"}
@@ -82,6 +83,9 @@ def main():
         for m in WIKILINK_RE.finditer(text):
             target = m.group(1).strip().rstrip("\\").strip()  # 去掉表格内 \| 转义残留的反斜杠
             if not target:
+                continue
+            # 附件双链（![[x.svg]] / [[x.pdf]]）不是笔记，跳过断链判定
+            if os.path.splitext(target)[1].lower() in ATTACH_EXT:
                 continue
             matched = target_index.get(target) or target_index.get(os.path.basename(target))
             if matched:
