@@ -1,0 +1,89 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>⚑ 纠偏雷达</Text>
+    </Box>
+    <Box style={{ background: '#FFF0F6', borderRadius: 22, padding: '7px 18px', flex: 1 }}>
+      <Text style={{ fontSize: 14.5, color: '#2B2B33' }}>23 处一手 vs 二手反证，是本周知识库最有价值的资产。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}>
+    <Box style={{ width: 620, background: '#FAFAFC', border: '1px solid #E8E8F0', borderRadius: 14, padding: '16px 20px', flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2B2B33' }}>纠偏标记密度 TOP6（按专题档案）</Text>
+      <Chart
+        style={{ height: 320, width: '100%' }}
+        chartType='barChart'
+        barDirection='bar'
+        colors={['#F02C7D']}
+        showLegend={false}
+        showDataLabels={true}
+        dataLabelColor='#2B2B33'
+        axisColor='#8A8A98'
+        background='#FFFFFF'
+        data={[
+          ['专题档案', '⚑ 纠偏数'],
+          ['昼夜节律与尿石素A', 3],
+          ['新备案速记 W50', 2],
+          ['W52 备案审查', 2],
+          ['云南植物平台', 2],
+          ['W51 产业化备案', 2],
+          ['抗衰靶点 W50', 2],
+        ]}
+      />
+      <Text style={{ fontSize: 11.5, color: '#8A8A98', lineHeight: 1.45 }}>
+        口径：统计 21 份实体档案正文中「⚑」标记数，合计 23 处，分布于 16 份档案；其余 10 份各 1 处。
+      </Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 12 }}>
+      <Box style={{ background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '14px 18px', flexDirection: 'column', gap: 8 }}>
+        <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#F02C7D' }}>四条最锋利的纠偏</Text>
+        <Text style={{ fontSize: 12.5, color: '#33333D', lineHeight: 1.5 }}>
+          1. <span style={{ fontWeight: 'bold' }}>AZD4017 反证</span>：全身抑制 87%，皮肤局部仅 1.1% 且损屏障（W51）
+        </Text>
+        <Text style={{ fontSize: 12.5, color: '#33333D', lineHeight: 1.5 }}>
+          2. <span style={{ fontWeight: 'bold' }}>SIRT6 双面性</span>：抗光老化确凿，炎症语境促炎 PMID 42577923（W52）
+        </Text>
+        <Text style={{ fontSize: 12.5, color: '#33333D', lineHeight: 1.5 }}>
+          3. <span style={{ fontWeight: 'bold' }}>PDRN 来源之辨</span>：小鼠 −41% 数据不得入妆字号（W50）
+        </Text>
+        <Text style={{ fontSize: 12.5, color: '#33333D', lineHeight: 1.5 }}>
+          4. <span style={{ fontWeight: 'bold' }}>算法年龄误差</span>：「−6 岁」落在 ±5.2 年预测误差内（W52）
+        </Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '14px 18px', flexDirection: 'column', gap: 8 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Box style={{ background: '#F02C7D', borderRadius: 14, padding: '3px 10px' }}>
+            <Text style={{ fontSize: 12, color: '#FFFFFF', fontWeight: 'bold' }}>AI</Text>
+          </Box>
+          <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2B2B33' }}>AI 分析总结</Text>
+        </Box>
+        <Text style={{ fontSize: 13.5, color: '#33333D', lineHeight: 1.55 }}>
+          纠偏密度超过档案总量，反映<span style={{ color: '#F02C7D', fontWeight: 'bold' }}>公众号叙事与一手文献之间存在系统性落差</span>。把「⚑ 纠偏」作为固定字段保留在档案中，比多收十条资讯更能防配方踩坑。
+        </Text>
+        <Text style={{ fontSize: 13.5, color: '#33333D', lineHeight: 1.55 }}>
+          建议：供应商提案一律先查「动物→人体、口服→外用、注射→涂抹、备案→功效」四类越级，再进入配方评估。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    来源于研发知识库 W50–W52 专题档案「⚑ 纠偏」字段统计（截至 2026-12-25）
+  </Text>
+</Slide>

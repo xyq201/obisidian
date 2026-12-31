@@ -1,0 +1,75 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>新原料备案追踪</Text>
+    </Box>
+    <Box style={{ background: '#FFF0F6', borderRadius: 22, padding: '7px 18px', flex: 1 }}>
+      <Text style={{ fontSize: 14.5, color: '#2B2B33' }}>21 个备案号入档；备案确凿，但功效证据须逐项核验。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}>
+    <Box style={{ width: 700, background: '#FAFAFC', border: '1px solid #E8E8F0', borderRadius: 14, padding: '16px 18px' }}>
+      <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2B2B33', marginBottom: 10 }}>重点备案号与证据成色（精选 8 项）</Text>
+      <Table
+        style={{ width: '100%', height: 385 }}
+        defaultTextStyle={{ fontSize: 12.5, textAlign: 'left', color: '#33333D' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#EEE8EE' } } }}
+        cells={[
+          [{ text: '备案号', textStyle: { bold: true, color: '#F02C7D' } }, { text: '原料', textStyle: { bold: true, color: '#F02C7D' } }, { text: '证据成色 / 风险', textStyle: { bold: true, color: '#F02C7D' } }],
+          ['20260183', '神经酸 C24:1', '本体文献 PMID 43047233（体外+HET-CAM）'],
+          ['20260186', '乙酰基八肽-72酰胺', '备案确凿；同系列数据不可套用'],
+          ['20260188', '硬脂酰丙氨酸钠', '表活非活性；无本体人体温和数据'],
+          ['20260189', '苦藏花素', '备案新增，机制待核'],
+          ['20260195', '昙花愈伤组织提取物', '二次备案；2023 多糖论文已撤稿'],
+          ['20260174', 'PLLA-PEG-PLLA', '妆字号唯一合规路径（监测期）'],
+          ['20250065', '滇牡丹籽油', 'Fitoterapia 2026 抗氧化一手数据'],
+          ['20210001', 'N-乙酰神经氨酸', '001 号燕窝酸；RFF+SA 复配文献'],
+        ]}
+      />
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E8E8F0', borderRadius: 14, padding: '14px 18px' }}>
+        <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2B2B33', marginBottom: 8 }}>「三锁原则」采购闸门</Text>
+        <Text style={{ fontSize: 13, color: '#33333D', lineHeight: 1.65 }}>
+          <span style={{ color: '#F02C7D', fontWeight: 'bold' }}>① 锁备案号：</span>具体国妆原备字 + 技术要求 + 监测期状态<br />
+          <span style={{ color: '#F02C7D', fontWeight: 'bold' }}>② 锁物料本体：</span>具体名称、部位、工艺，不接受系列套用<br />
+          <span style={{ color: '#F02C7D', fontWeight: 'bold' }}>③ 锁链长/纯度：</span>LC-MS 链长分布、纯度、添加量-功效数据
+        </Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '16px 20px', flexDirection: 'column', gap: 10 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Box style={{ background: '#F02C7D', borderRadius: 14, padding: '3px 10px' }}>
+            <Text style={{ fontSize: 12, color: '#FFFFFF', fontWeight: 'bold' }}>AI</Text>
+          </Box>
+          <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>AI 分析总结</Text>
+        </Box>
+        <Text style={{ fontSize: 13.5, color: '#33333D', lineHeight: 1.55 }}>
+          21 个备案号中，<span style={{ color: '#F02C7D', fontWeight: 'bold' }}>仅神经酸与滇牡丹籽油有本体一手机制文献</span>，其余多为备案事实确凿、功效待验。备案 ≠ 功效认证 ≠ 监测期准入。
+        </Text>
+        <Text style={{ fontSize: 13.5, color: '#33333D', lineHeight: 1.55 }}>
+          采购先过三锁再谈机制强弱；M 开头药辅料登记编号不得作为化妆品使用依据；撤稿论文（PMID 39903986）一律排除。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    来源于 NMPA 新原料备案公示；绿翊合规 / 中贸合规中心；研发知识库 W50–W52 备案速记与审查档案
+  </Text>
+</Slide>

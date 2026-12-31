@@ -1,0 +1,84 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: 'linear-gradient(150deg, #FFF0F6 0%, #FFFFFF 55%, #F0F6FF 100%)',
+  flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #F0DCE8' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>结论与下期预告</Text>
+    </Box>
+    <Box style={{ background: '#FFFFFF', borderRadius: 22, padding: '7px 18px', border: '1px solid #FAD9E8', flex: 1 }}>
+      <Text style={{ fontSize: 14.5, color: '#2B2B33' }}>三条可执行动作 + 主题去重台账</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}>
+    <Box style={{ width: 680, flexDirection: 'column', gap: 12 }}>
+      <Box style={{ background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '14px 18px', flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+        <Text style={{ fontSize: 24, color: '#F02C7D', fontWeight: 'bold' }}>1</Text>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Text style={{ fontSize: 15.5, fontWeight: 'bold', color: '#2B2B33' }}>三层矩阵 + 七级证据落到面霜宣称清单</Text>
+          <Text style={{ fontSize: 13, color: '#4A4A58', lineHeight: 1.45 }}>
+            逐条标注层级、证据等级与可测终点（TEWL/乳酸刺痛/红斑 a 值），作备案与文案审校底稿。
+          </Text>
+        </Box>
+      </Box>
+      <Box style={{ background: '#EAF3FF', border: '1px solid #D4E6FF', borderRadius: 14, padding: '14px 18px', flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+        <Text style={{ fontSize: 24, color: '#2F80ED', fontWeight: 'bold' }}>2</Text>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Text style={{ fontSize: 15.5, fontWeight: 'bold', color: '#2B2B33' }}>候选活性物进入验证阶段</Text>
+          <Text style={{ fontSize: 13, color: '#4A4A58', lineHeight: 1.45 }}>
+            神经酸（稳定性+人体功效）、尿石素A（1% 阈值）、玻色因「单体 vs 复方」析因试验。
+          </Text>
+        </Box>
+      </Box>
+      <Box style={{ background: '#EFFAF3', border: '1px solid #CDEBD9', borderRadius: 14, padding: '14px 18px', flexDirection: 'row', gap: 16, alignItems: 'flex-start' }}>
+        <Text style={{ fontSize: 24, color: '#239B56', fontWeight: 'bold' }}>3</Text>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Text style={{ fontSize: 15.5, fontWeight: 'bold', color: '#2B2B33' }}>采购准入执行「三锁 + 人源一票否决」</Text>
+          <Text style={{ fontSize: 13, color: '#4A4A58', lineHeight: 1.45 }}>
+            锁备案号、物料本体、链长/纯度/浓度；人源细胞/组织/培养基直接合规否决。
+          </Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, background: '#FFFFFF', border: '1px solid #E8E8F0', borderRadius: 14, padding: '18px 22px', flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>每周主题去重台账</Text>
+      <Text style={{ fontSize: 13, color: '#33333D', lineHeight: 1.5 }}>
+        <span style={{ color: '#F02C7D', fontWeight: 'bold' }}>已出 · 2026-W53：</span>神经美容与皮肤长寿趋势洞察
+      </Text>
+      <Box style={{ height: 1, background: '#E8E8F0' }} />
+      <Text style={{ fontSize: 13, color: '#6B6B7B', lineHeight: 1.65 }}>
+        后续排期（主题互不重复）：<br />
+        W54 医美术后修护<br />
+        W55 PLLA 与再生材料<br />
+        W56 敏感肌屏障与 TRPV1<br />
+        W57 抗衰多肽与递送技术<br />
+        W58 发酵与合成生物原料<br />
+        W59 防晒与光老化防护<br />
+        W60 头皮与毛发长寿
+      </Text>
+      <Box style={{ background: '#FFF0F6', borderRadius: 10, padding: '10px 14px', marginTop: 'auto' }}>
+        <Text style={{ fontSize: 12, color: '#6B6B7B', lineHeight: 1.5 }}>
+          每期落收件箱，随周五知识库迭代统一去重、拆解、建双链并入库。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    数据来源汇总：Stratistics MRC｜FBeauty未来迹｜用户说数据｜界面新闻｜NMPA 公示｜研发知识库 W50–W52 专题档案｜本报告基于可核查公开与内部数据，供研发参考
+  </Text>
+</Slide>

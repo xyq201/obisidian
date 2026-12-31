@@ -1,0 +1,78 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>赛道热度反差</Text>
+    </Box>
+    <Box style={{ background: '#FFF0F6', borderRadius: 22, padding: '7px 18px', flex: 1 }}>
+      <Text style={{ fontSize: 14.5, color: '#2B2B33' }}>护肤大盘负增长，长寿科学声量翻倍；预算应向证据链确定性集中。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}>
+    <Box style={{ width: 650, background: '#FAFAFC', border: '1px solid #E8E8F0', borderRadius: 14, padding: '18px 20px', flexDirection: 'column', gap: 14 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>两组不同口径的增速对照</Text>
+      <Box style={{ flexDirection: 'row', gap: 14 }}>
+        <Box style={{ flex: 1, background: '#EAF3FF', borderRadius: 12, padding: '16px 18px' }}>
+          <Text style={{ fontSize: 13, color: '#7A7A8C' }}>美容护肤交易额同比</Text>
+          <Text style={{ fontSize: 40, color: '#2F80ED', fontWeight: 'bold' }}>−4.88%</Text>
+          <Text style={{ fontSize: 12.5, color: '#6B6B7B', lineHeight: 1.5 }}>2026 年前 8 个月，核心品类中唯一负增长</Text>
+        </Box>
+        <Box style={{ flex: 1, background: '#FFF0F6', borderRadius: 12, padding: '16px 18px' }}>
+          <Text style={{ fontSize: 13, color: '#7A7A8C' }}>长寿科学护肤声量同比</Text>
+          <Text style={{ fontSize: 40, color: '#F02C7D', fontWeight: 'bold' }}>+107.1%</Text>
+          <Text style={{ fontSize: 12.5, color: '#6B6B7B', lineHeight: 1.5 }}>2025-07 至 2026-06，全网关联总声量 20.7 万</Text>
+        </Box>
+      </Box>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E8E8F0', borderRadius: 10, padding: '12px 16px' }}>
+        <Table
+          style={{ width: '100%', height: 170 }}
+          defaultTextStyle={{ fontSize: 13, textAlign: 'left', color: '#33333D' }}
+          defaultCellStyle={{ border: { bottom: { width: 1, color: '#EEE8EE' } } }}
+          cells={[
+            [{ text: '指标', textStyle: { bold: true, color: '#F02C7D' } }, { text: '数值', textStyle: { bold: true, color: '#F02C7D' } }, { text: '统计口径 / 来源', textStyle: { bold: true, color: '#F02C7D' } }],
+            ['护肤大盘交易额', '−4.88%', '前8月同比｜FBeauty未来迹'],
+            ['长寿护肤声量', '20.7 万', '全网关联量｜用户说数据'],
+            ['声量同比涨幅', '+107.1%', '2025-07~2026-06｜用户说数据'],
+            ['神经美容 CAGR', '+10.2%', '2026–2034 预测｜Stratistics MRC'],
+          ]}
+        />
+      </Box>
+      <Text style={{ fontSize: 11.5, color: '#8A8A98', lineHeight: 1.4 }}>
+        注：交易额、社媒声量、市场预测属不同量纲，不作同轴比较；表中逐项列明口径，仅用于判断方向性反差。
+      </Text>
+    </Box>
+
+    <Box style={{ flex: 1, background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '16px 20px', flexDirection: 'column', gap: 10 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Box style={{ background: '#F02C7D', borderRadius: 14, padding: '3px 10px' }}>
+          <Text style={{ fontSize: 12, color: '#FFFFFF', fontWeight: 'bold' }}>AI</Text>
+        </Box>
+        <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>AI 分析总结</Text>
+      </Box>
+      <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+        社媒声量 +107.1% 与交易额 −4.88% 的方向背离，说明<span style={{ color: '#F02C7D', fontWeight: 'bold' }}>「长寿科学」是认知热点，但尚未自动转化为购买</span>。2026 年美妆创新从单一活性物竞争转向生物学靶点 + 工程技术，品牌需要把概念热度翻译成可验证功效。
+      </Text>
+      <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+        建议：在研面霜不追「长寿」泛标签，而锁定「神经-基质稳态 + 光电非破口期舒缓维稳」，用 14–28 天人体对照数据建立转化证据；研发与科学传播共用一套七级证据标签，避免声量先行、证据缺位。
+      </Text>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    来源于 FBeauty未来迹（2026 前8月）；用户说数据（2025-07~2026-06）；界面新闻·看见美业（2026-12-24）
+  </Text>
+</Slide>

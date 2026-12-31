@@ -1,0 +1,76 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>宣称分层与七级证据</Text>
+    </Box>
+    <Box style={{ background: '#FFF0F6', borderRadius: 22, padding: '7px 18px', flex: 1 }}>
+      <Text style={{ fontSize: 14.5, color: '#2B2B33' }}>把每条宣称归位到证据层级，是神经美容最有效的合规闸门。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}>
+    <Box style={{ width: 650, background: '#FAFAFC', border: '1px solid #E8E8F0', borderRadius: 14, padding: '16px 20px', flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>三层宣称-证据矩阵（PMID 43023814）</Text>
+      <Table
+        style={{ width: '100%', height: 250 }}
+        defaultTextStyle={{ fontSize: 13, textAlign: 'left', color: '#33333D' }}
+        defaultCellStyle={{ border: { bottom: { width: 1, color: '#EEE8EE' } } }}
+        cells={[
+          [{ text: '层级', textStyle: { bold: true, color: '#F02C7D' } }, { text: '可测终点', textStyle: { bold: true, color: '#F02C7D' } }, { text: '面霜取舍', textStyle: { bold: true, color: '#F02C7D' } }],
+          ['① 皮肤局部层\nlocal cutaneous', '舒缓、修护、紧致、TEWL、乳酸刺痛、红斑 a 值、IL-6/PGE2', { text: '✅ 当前只做这一层', textStyle: { color: '#239B56', bold: true } }],
+          ['② 外周生理层\nperipheral', '局部神经血管反应、皮质醇局部水平', { text: '⚠ 需 RCT + 客观终点', textStyle: { color: '#C98A00', bold: true } }],
+          ['③ 中枢情绪层\ncentral/emotional', '减压、情绪改善、脑电波、痛觉阈值', { text: '❌ 无终点一律不碰', textStyle: { color: '#F02C7D', bold: true } }],
+        ]}
+      />
+      <Box style={{ background: '#FFF0F6', borderRadius: 10, padding: '12px 16px' }}>
+        <Text style={{ fontSize: 13, color: '#33333D', lineHeight: 1.5 }}>
+          严禁表述：抗焦虑、减压、调节皮质醇、抑制 CGRP、修复神经纤维、类肉毒/阻断神经传递；术后仅写「光电非破口恢复期/居家维持」。
+        </Text>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 16 }}>
+      <Box style={{ background: '#FFFFFF', border: '1px solid #E8E8F0', borderRadius: 14, padding: '14px 18px' }}>
+        <Text style={{ fontSize: 15, fontWeight: 'bold', color: '#2B2B33', marginBottom: 8 }}>七级证据标签（立项文档强制）</Text>
+        <Text style={{ fontSize: 12.5, color: '#33333D', lineHeight: 1.55 }}>
+          ① 原料体外　② 3D 模型　③ 动物　④ 人体 RCT　⑤ 真实世界 RWE　⑥ 厂商自述　⑦ 专利实施例
+        </Text>
+        <Text style={{ fontSize: 12, color: '#7A7A8C', lineHeight: 1.5, marginTop: 6 }}>
+          补充：无对照组人体开放标签研究一律标「探索性」；禁用算法年龄与厂商年龄换算值作主宣称。
+        </Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#FFF0F6', border: '1px solid #FAD9E8', borderRadius: 14, padding: '16px 20px', flexDirection: 'column', gap: 10 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+          <Box style={{ background: '#F02C7D', borderRadius: 14, padding: '3px 10px' }}>
+            <Text style={{ fontSize: 12, color: '#FFFFFF', fontWeight: 'bold' }}>AI</Text>
+          </Box>
+          <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#2B2B33' }}>AI 分析总结</Text>
+        </Box>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          PMID 43023814 把皮肤定义为<span style={{ color: '#F02C7D', fontWeight: 'bold' }}>外周神经免疫内分泌器官</span>，同时明确指出神经美容证据仍异质。三层矩阵把「能不能说」从主观判断变成查表动作。
+        </Text>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          七级标签 + 三层矩阵组合使用：先判层级是否合规，再标证据等级是否足够。建议立即把在研面霜拟宣称逐条填表，作为备案与文案审校底稿。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    来源于 Experimental Dermatology 2026（PMID 43023814 / DOI 10.1111/exd.70372）；研发知识库《神经美容证据分层框架》《七级证据标签》
+  </Text>
+</Slide>

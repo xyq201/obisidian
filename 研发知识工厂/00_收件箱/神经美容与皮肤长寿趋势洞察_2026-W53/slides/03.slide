@@ -1,0 +1,56 @@
+<Slide style={{
+  width: '1280px', height: '720px', padding: '20px 56px 24px 56px',
+  background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between',
+}}>
+  <Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}>
+    <Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}>
+      <Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>01 市场趋势</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>02 宣称与证据</Text>
+      <Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text>
+      <Text style={{ fontSize: 14, color: '#A0A0AE' }}>03 分析师精选案例</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text>
+  </Box>
+
+  <Box style={{ marginTop: 14 }}>
+    <Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 22px', alignSelf: 'flex-start' }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>核心洞察</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'column', gap: 18, marginTop: 12, flex: 1 }}>
+    <Box style={{ flexDirection: 'row', gap: 20, flex: 1 }}>
+      <Box style={{ flex: 1, background: '#FFF4F9', border: '1px solid #FAD9E8', borderRadius: 14, padding: '18px 22px', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 18, color: '#F02C7D', fontWeight: 'bold' }}>洞察一</Text>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          护肤大盘 2026 前 8 月同比 −4.88%，但「长寿科学护肤」声量同比 +107.1%，神经美容市场 2026 年 12 亿美元、2034 年预计 26 亿美元（CAGR 10.2%）。需求收缩与高增长赛道并存，建议把资源集中到神经-基质稳态与可测局部功效，避开泛化抗老叙事。
+        </Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#F0F6FF', border: '1px solid #D4E6FF', borderRadius: 14, padding: '18px 22px', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 18, color: '#2F80ED', fontWeight: 'bold' }}>洞察二</Text>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          Cell 2026（PMID 42468523）给出 Nefh/Vglut2→谷氨酸→成纤维细胞胶原的体内因果链；压力轴五条通路、GABA/DOR/CGRP 情绪靶点下沉到分子级。建议以真实靶点建体外筛选模型，不堆砌「类肉毒」肽与厂商年龄换算值。
+        </Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: 20, flex: 1 }}>
+      <Box style={{ flex: 1, background: '#F6F2FF', border: '1px solid #E3D9FF', borderRadius: 14, padding: '18px 22px', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 18, color: '#7C4DFF', fontWeight: 'bold' }}>洞察三</Text>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          知识库 21 份档案沉淀 34 个 PMID、21 个备案号、23 处 ⚑ 纠偏。SIRT6 促炎反证、AZD4017 皮肤局部阴性、算法年龄 ±5.2 年误差共同指向：立项须强制「七级证据标签 + 三锁原则」，无对照人体研究一律标探索性。
+        </Text>
+      </Box>
+      <Box style={{ flex: 1, background: '#EFFAF3', border: '1px solid #CDEBD9', borderRadius: 14, padding: '18px 22px', flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 18, color: '#239B56', fontWeight: 'bold' }}>洞察四</Text>
+        <Text style={{ fontSize: 14, color: '#33333D', lineHeight: 1.55 }}>
+          人源来源一票否决（脐带血培养基/MSC 外泌体）、PLLA 注射禁入妆字号、备案 ≠ 功效。面霜宣称压在皮肤局部层（舒缓、修护、屏障稳态），以 TEWL、乳酸刺痛、红斑 a 值为可测终点，不触碰中枢/情绪层。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>
+    来源：Stratistics MRC（2026-11-06）；界面新闻（2026-12-24）；研发知识库 W50–W52 专题档案统计
+  </Text>
+</Slide>
