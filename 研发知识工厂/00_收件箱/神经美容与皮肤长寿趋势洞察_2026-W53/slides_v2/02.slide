@@ -1,0 +1,30 @@
+<Slide style={{ width: '1280px', height: '720px', padding: '20px 56px 24px 56px', background: '#FFFFFF', flexDirection: 'column', justifyContent: 'space-between' }}><Box style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', height: 36, borderBottom: '1px solid #E8E8F0' }}><Box style={{ flexDirection: 'row', gap: 14, alignItems: 'center' }}><Text style={{ fontSize: 14, color: '#F02C7D', fontWeight: 'bold' }}>01 市场趋势</Text><Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text><Text style={{ fontSize: 14, color: '#A0A0AE', fontWeight: 'normal' }}>02 宣称与证据</Text><Text style={{ fontSize: 14, color: '#CCCCD6' }}>|</Text><Text style={{ fontSize: 14, color: '#A0A0AE', fontWeight: 'normal' }}>03 分析师精选案例</Text></Box><Text style={{ fontSize: 13, color: '#F02C7D', fontWeight: 'bold' }}>华喜研发知识工厂</Text></Box><Box style={{ flexDirection: 'row', alignItems: 'center', gap: 16, marginTop: 14 }}><Box style={{ background: '#F02C7D', borderRadius: 22, padding: '7px 20px' }}><Text style={{ fontSize: 20, color: '#FFFFFF', fontWeight: 'bold' }}>目录与数据范围</Text></Box><Box style={{ background: '#FFF0F6', borderRadius: 22, padding: '7px 18px', flex: 1 }}><Text style={{ fontSize: 14.5, color: '#2B2B33' }}>三类数据交叉验证，全部口径可回溯</Text></Box></Box><Box style={{ flexDirection: 'row', gap: 20, marginTop: 16, flex: 1 }}><Box style={{ width: 540, flexDirection: 'column', gap: 14 }}>
+      <Box style={{ background: '#FFF4F9', border: '1px solid #FAD9E8', borderRadius: 14, padding: '16px 20px', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+        <Text style={{ fontSize: 30, color: '#F02C7D', fontWeight: 'bold' }}>01</Text>
+        <Box style={{ flexDirection: 'column', gap: 5 }}><Text style={{ fontSize: 18, fontWeight: 'bold', color: '#2B2B33' }}>市场趋势</Text>
+        <Text style={{ fontSize: 13.5, color: '#6B6B7B' }}>市场规模、赛道反差、知识库证据资产盘点</Text></Box>
+      </Box>
+      <Box style={{ background: '#EAF3FF', border: '1px solid #D4E6FF', borderRadius: 14, padding: '16px 20px', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+        <Text style={{ fontSize: 30, color: '#2F80ED', fontWeight: 'bold' }}>02</Text>
+        <Box style={{ flexDirection: 'column', gap: 5 }}><Text style={{ fontSize: 18, fontWeight: 'bold', color: '#2B2B33' }}>宣称与证据</Text>
+        <Text style={{ fontSize: 13.5, color: '#6B6B7B' }}>靶点热度、三层矩阵、备案追踪、纠偏雷达</Text></Box>
+      </Box>
+      <Box style={{ background: '#EFFAF3', border: '1px solid #CDEBD9', borderRadius: 14, padding: '16px 20px', flexDirection: 'row', alignItems: 'center', gap: 18 }}>
+        <Text style={{ fontSize: 30, color: '#239B56', fontWeight: 'bold' }}>03</Text>
+        <Box style={{ flexDirection: 'column', gap: 5 }}><Text style={{ fontSize: 18, fontWeight: 'bold', color: '#2B2B33' }}>分析师精选案例</Text>
+        <Text style={{ fontSize: 13.5, color: '#6B6B7B' }}>6 款真实新品逐案拆解 + 横向对比矩阵</Text></Box>
+      </Box>
+      <Image src="assets/mood_lab.png" style={{ width: 540, height: 200, borderRadius: 12, objectFit: 'cover' }} />
+      <Text style={{ fontSize: 11, color: '#8A8A98' }}>概念视觉示意（非产品实拍）｜统一编辑摄影风格</Text>
+    </Box>
+    <Box style={{ flex: 1, background: '#FAFAFC', border: '1px solid #E8E8F0', borderRadius: 14, padding: '20px 24px', flexDirection: 'column', gap: 12 }}>
+      <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#2B2B33' }}>数据范围与来源</Text>
+      <Text style={{ fontSize: 13.5, color: '#2B2B33', lineHeight: 1.55 }}><span style={{ color: '#F02C7D', fontWeight: 'bold' }}>赛道范围：</span>神经美容、皮肤长寿、医美术后非破口修护</Text>
+      <Text style={{ fontSize: 13.5, color: '#2B2B33', lineHeight: 1.55 }}><span style={{ color: '#F02C7D', fontWeight: 'bold' }}>时间窗口：</span>2025-11 至 2026-12（公开）；2026-12-06 至 12-29（内部档案）</Text>
+      <Text style={{ fontSize: 13.5, color: '#2B2B33', lineHeight: 1.55 }}><span style={{ color: '#F02C7D', fontWeight: 'bold' }}>来源①：</span>Stratistics MRC、FBeauty未来迹、用户说数据、界面新闻、品牌官网</Text>
+      <Text style={{ fontSize: 13.5, color: '#2B2B33', lineHeight: 1.55 }}><span style={{ color: '#F02C7D', fontWeight: 'bold' }}>来源②：</span>研发知识库 21 份专题档案（34 PMID / 14 DOI / 21 备案号）</Text>
+      <Text style={{ fontSize: 13.5, color: '#2B2B33', lineHeight: 1.55 }}><span style={{ color: '#F02C7D', fontWeight: 'bold' }}>来源③：</span>NMPA 新原料备案公示；绿翊合规 / 中贸合规中心</Text>
+      <Box style={{ background: '#FFF0F6', borderRadius: 10, padding: '12px 16px', marginTop: 'auto' }}>
+        <Text style={{ fontSize: 12.5, color: '#6B6B7B', lineHeight: 1.5 }}>口径纪律：厂商自述与同行评议分开；不把动物/口服/注射数据平移至外用化妆品；所有数值附来源与统计口径。</Text>
+      </Box>
+    </Box></Box><Text style={{ fontSize: 12, color: '#8A8A98', marginTop: 8 }}>数据范围：神经美容与皮肤长寿｜2025-11 至 2026-12｜华喜研发知识工厂 2026-W53</Text></Slide>
